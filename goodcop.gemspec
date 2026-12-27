@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'goodcop'
-  s.version     = '0.9.9'
+  s.version     = ENV.fetch('GEM_VERSION', '0.0.0.dev').delete_prefix('v')
 
   s.required_ruby_version = '>= 3.0'
 
